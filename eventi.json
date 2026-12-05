@@ -935,6 +935,30 @@
       "fonte": "https://podopodo.it/trail-running/2027/01/06/trail-della-lepre-bianca/",
       "verifica": "aggregatore",
       "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
+      "id": "auto-ea12f4b0017593b2",
+      "nome": "CALABROSA 2027",
+      "data": "2027-01-06",
+      "luogo": "SANT' EUFEMIA VIA INDIPENDENZA 35 BRESCIA ORATORIO FRASSATI",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "8 km, 17 km",
+      "fonte": "https://podopodo.it/corse-e-camminate-non-competitive/2027/01/06/calabrosa-2027/",
+      "verifica": "aggregatore",
+      "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
+      "id": "auto-3fd94c26c4548291",
+      "nome": "CALABROSA 2027",
+      "data": "2027-01-06",
+      "luogo": "SANT EUFEMIA ORATORIO FRASSATI VIA INDIPENDENZA 35 BS",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "8 km",
+      "fonte": "https://corsenoncompetitive.it/corse/calabrosa-2027/",
+      "verifica": "aggregatore",
+      "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
     }
   ]
 }

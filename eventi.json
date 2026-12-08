@@ -959,6 +959,30 @@
       "fonte": "https://corsenoncompetitive.it/corse/calabrosa-2027/",
       "verifica": "aggregatore",
       "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
+      "id": "auto-03957e602102735b",
+      "nome": "6 ORE DI NATALE",
+      "data": "2026-12-20",
+      "luogo": "San Giovanni di polaveno bs",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "7 km",
+      "fonte": "https://podopodo.it/corse-e-camminate-non-competitive/2026/12/20/6-ore-di-natale/",
+      "verifica": "aggregatore",
+      "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
+      "id": "auto-3be1a8b79e08bb1f",
+      "nome": "28a STRACASORATE",
+      "data": "2027-01-10",
+      "luogo": "CASORATE PRIMO",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "7 km, 10 km, 14 km, 21 km",
+      "fonte": "https://podopodo.it/corse-e-camminate-non-competitive/2027/01/10/28a-stracasorate/",
+      "verifica": "aggregatore",
+      "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
     }
   ]
 }

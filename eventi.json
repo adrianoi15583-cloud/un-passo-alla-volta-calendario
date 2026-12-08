@@ -1,6 +1,30 @@
 {
   "events": [
     {
+      "id": "auto-bce603de9b0fc8a5",
+      "nome": "10° CORSA DEI BABBI NATALE A PONZANO VENETO",
+      "data": "2026-11-29",
+      "luogo": "Stadio Comunale di Ponzano Veneto (TV) - Via del bellato 2",
+      "regione": "Veneto",
+      "tipo": "Camminata",
+      "distanza": "6 km, 10 km",
+      "fonte": "https://podopodo.it/corse-e-camminate-non-competitive/2026/11/29/10-corsa-dei-babbi-natale-a-ponzano-veneto/",
+      "verifica": "aggregatore",
+      "note": "Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
+      "id": "auto-ab2c1d6315726e8e",
+      "nome": "5ª MARCIA CORRI BAGNOLO",
+      "data": "2026-11-29",
+      "luogo": "Bagnolo Cremasco (CR)",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "7-13-18 km",
+      "fonte": "https://www.fiaspcremona.it/calendario",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Cremona; organizzatore: G.P. Bagnolese"
+    },
+    {
       "id": "new26-7camp",
       "nome": "14° I sette campanili ",
       "data": "2026-12-06",
@@ -49,6 +73,30 @@
       "note": "Partenza 9:30, Polisportiva Union 81, Via Tincani Martelli 140. Iscrizione gratuita sul posto."
     },
     {
+      "id": "auto-4838462dea9c6c95",
+      "nome": "28ª MARCIA DEI TRI CAPITEI",
+      "data": "2026-12-06",
+      "luogo": "Via Palesella, 42C - Cerea",
+      "regione": "Veneto",
+      "tipo": "Camminata",
+      "distanza": "6 - 12 - 19 km",
+      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/202-tri-capitei/2026-12-06-00-00",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Verona; organizzatore: Ass. Quartiere Palesella G.P.; nessun annullamento segnalato nella scheda al controllo del 2026-11-25"
+    },
+    {
+      "id": "auto-f9733bc84c0b1c8a",
+      "nome": "40ª CAMMINATA PER GLI AMICI SCOMPARSI",
+      "data": "2026-12-06",
+      "luogo": "Palazzo Pignano (CR)",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "6-11-15 km",
+      "fonte": "https://www.fiaspcremona.it/vai-al-mese/12/2026",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Cremona; organizzatore: Gruppi FIASP Comitato Territoriale di Cremona"
+    },
+    {
       "id": "dic26-chievo-cason-06",
       "nome": "46ª Caminada fra i campi del Cason",
       "data": "2026-12-06",
@@ -71,6 +119,18 @@
       "fonte": "https://www.3province.net/anno2026/Calendario_marce.php",
       "verifica": "aggregatore",
       "note": "Partenza 8:00–9:00; fonte calendario CIMS. Verificare eventuali variazioni con gli organizzatori."
+    },
+    {
+      "id": "auto-bab8cc96d5295196",
+      "nome": "CORRI PER TELETHON",
+      "data": "2026-12-06",
+      "luogo": "Bonate Sotto (BG)",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "Da consultare",
+      "fonte": "https://fiaspbergamo.it/manifestazioni/",
+      "verifica": "organizzatore",
+      "note": "Calendario ludico-motorio FIASP Bergamo e Brescia; verificare modalità di partecipazione con gli organizzatori.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
     },
     {
       "id": "dic26-veneto-risorgive-06",
@@ -157,6 +217,18 @@
       "note": "Marcia indicata dal calendario IlPodismo; verificare eventuali aggiornamenti."
     },
     {
+      "id": "auto-add142ce54ccba93",
+      "nome": "CORSA DELLA COMETA A CASTELNOVO BARIANO",
+      "data": "2026-12-08",
+      "luogo": "Castelnovo Bariano Piazza Municipale",
+      "regione": "Veneto",
+      "tipo": "Camminata",
+      "distanza": "Km 5 e 10 - pianeggianti",
+      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2026-corsa-cometa/2026-12-08-07-00",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Verona; organizzatore: Pro Loco Castelnovo Bariano; nessun annullamento segnalato nella scheda al controllo del 2026-11-28; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
       "id": "dic26-roma-penta-08",
       "nome": "Penta Run Memorial Silvio di Francia",
       "data": "2026-12-08",
@@ -167,6 +239,18 @@
       "fonte": "https://katashi.it/podistica/home.nsf/web-prossimegare%21openform",
       "verifica": "aggregatore",
       "note": "Parco di Centocelle, partenza indicata ore 9:00. Verificare con organizzatore."
+    },
+    {
+      "id": "auto-8f6346c3bdbcfff5",
+      "nome": "19ª CAMMINATA \"BERGAMO HA UN CUORE GRANDE\" PER LA SOLIDARIETA'",
+      "data": "2026-12-13",
+      "luogo": "Bergamo (BG)",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "Da consultare",
+      "fonte": "https://fiaspbergamo.it/manifestazioni/",
+      "verifica": "organizzatore",
+      "note": "Calendario ludico-motorio FIASP Bergamo e Brescia; verificare modalità di partecipazione con gli organizzatori.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
     },
     {
       "id": "dic26-modena-13",
@@ -203,6 +287,18 @@
       "fonte": "https://www.ilpodismo.it/calendario/mese/2026-12/",
       "verifica": "aggregatore",
       "note": "Fonte calendario IlPodismo. Verificare eventuali variazioni con gli organizzatori."
+    },
+    {
+      "id": "auto-1987be815f8ad75b",
+      "nome": "38° MARCIA DEL MANDORLATO",
+      "data": "2026-12-13",
+      "luogo": "Cologna Veneta, Via XX marzo 68 presso Palazzetto dello sport Comunale",
+      "regione": "Veneto",
+      "tipo": "Camminata",
+      "distanza": "6 - 11 - 17 km",
+      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2026-marcia-del-mandorlato/2026-12-13-17-30",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Verona; organizzatore: Podistica Colognese; nessun annullamento segnalato nella scheda al controllo del 2026-11-25"
     },
     {
       "id": "new26-pignano",
@@ -301,6 +397,18 @@
       "note": "Partenza libera 8:00–9:00; fonte ATL42195. Verificare eventuali variazioni con gli organizzatori."
     },
     {
+      "id": "auto-03957e602102735b",
+      "nome": "6 ORE DI NATALE",
+      "data": "2026-12-20",
+      "luogo": "San Giovanni di polaveno bs",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "7 km",
+      "fonte": "https://podopodo.it/corse-e-camminate-non-competitive/2026/12/20/6-ore-di-natale/",
+      "verifica": "aggregatore",
+      "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
       "id": "new26-trezzo",
       "nome": "Camminata di Natale per solidarietà",
       "data": "2026-12-20",
@@ -397,6 +505,90 @@
       "note": "Partenza indicata ore 14:00. Verificare modalità di partecipazione."
     },
     {
+      "id": "auto-f20aafaf38fae2d8",
+      "nome": "53° EDIZIONE DE LA CIASPOLADA",
+      "data": "2027-01-05",
+      "luogo": "BORGO D'ANAUNIA",
+      "regione": "Trentino-Alto Adige",
+      "tipo": "Camminata",
+      "distanza": "7 km",
+      "fonte": "https://podopodo.it/ciaspolate-winter-nordic-walking-2/2027/01/05/53-edizione-de-la-ciaspolada/",
+      "verifica": "aggregatore",
+      "note": "Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
+      "id": "auto-65a5f77ff6d42138",
+      "nome": "39ª CAMINADA DE BACO",
+      "data": "2027-01-06",
+      "luogo": "Bovolone Via Casella",
+      "regione": "Veneto",
+      "tipo": "Camminata",
+      "distanza": "6 - 12 -18 km",
+      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2027-caminada-de-baco/2027-01-06-00-00",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Verona; organizzatore: Gruppo Sociale Sportivo Casella; nessun annullamento segnalato nella scheda al controllo del 2026-11-25"
+    },
+    {
+      "id": "auto-ea12f4b0017593b2",
+      "nome": "CALABROSA 2027",
+      "data": "2027-01-06",
+      "luogo": "SANT' EUFEMIA VIA INDIPENDENZA 35 BRESCIA ORATORIO FRASSATI",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "8 km, 17 km",
+      "fonte": "https://podopodo.it/corse-e-camminate-non-competitive/2027/01/06/calabrosa-2027/",
+      "verifica": "aggregatore",
+      "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
+      "id": "auto-3fd94c26c4548291",
+      "nome": "CALABROSA 2027",
+      "data": "2027-01-06",
+      "luogo": "SANT EUFEMIA ORATORIO FRASSATI VIA INDIPENDENZA 35 BS",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "8 km",
+      "fonte": "https://corsenoncompetitive.it/corse/calabrosa-2027/",
+      "verifica": "aggregatore",
+      "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
+      "id": "auto-30d167c0dce124e2",
+      "nome": "TRAIL DELLA LEPRE BIANCA",
+      "data": "2027-01-06",
+      "luogo": "Ristoro Magna e Bevi - Passo Pian delle Fugazze - Vallarsa",
+      "regione": "Trentino-Alto Adige",
+      "tipo": "Camminata",
+      "distanza": "17 km",
+      "fonte": "https://podopodo.it/trail-running/2027/01/06/trail-della-lepre-bianca/",
+      "verifica": "aggregatore",
+      "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
+      "id": "auto-3be1a8b79e08bb1f",
+      "nome": "28a STRACASORATE",
+      "data": "2027-01-10",
+      "luogo": "CASORATE PRIMO",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "7 km, 10 km, 14 km, 21 km",
+      "fonte": "https://podopodo.it/corse-e-camminate-non-competitive/2027/01/10/28a-stracasorate/",
+      "verifica": "aggregatore",
+      "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
+      "id": "auto-73e6000a76328eb9",
+      "nome": "30° EL GIRO DEL TARTARO",
+      "data": "2027-01-10",
+      "luogo": "Vigasio Impianti Sportivi Comunali Via Alazeri 3",
+      "regione": "Veneto",
+      "tipo": "Camminata",
+      "distanza": "7 - 14 km",
+      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2027-el-giro-del-tartaro/2027-01-10-00-00",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Verona; organizzatore: Olimpia Club Vigasio A.S.D.; nessun annullamento segnalato nella scheda al controllo del 2026-11-28; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
       "id": "new27-cascine",
       "nome": "45° Giro delle cascine",
       "data": "2027-01-10",
@@ -407,6 +599,42 @@
       "fonte": "https://www.atletica42195.it/wp/events/categoria/corse-non-competitive/elenco/?tribe-bar-date=2026-10-01",
       "verifica": "aggregatore",
       "note": "Partenza libera 7:30–9:00; fonte ATL42195. Verificare eventuali variazioni con gli organizzatori."
+    },
+    {
+      "id": "auto-810b4bb99afb3939",
+      "nome": "18ª PASSI NEL TEMPO - MARCIA GUIDATA",
+      "data": "2027-01-16",
+      "luogo": "Monteforte d’Alpone P.za Salvo d'Acquisto",
+      "regione": "Veneto",
+      "tipo": "Camminata",
+      "distanza": "10 km",
+      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2027-passi-nel-tempo/2027-01-16-00-00",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Verona; organizzatore: A.S.D. Valdapone; nessun annullamento segnalato nella scheda al controllo del 2026-11-25"
+    },
+    {
+      "id": "auto-b08dbf3a4c92d204",
+      "nome": "46ª CAMMINATA PANDINESE",
+      "data": "2027-01-17",
+      "luogo": "Pandino (CR) - [Palestra Scuole Elementari]",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "8,5-13,5-18,5-22 km",
+      "fonte": "https://www.fiaspcremona.it/vai-al-mese/1/2027",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Cremona; organizzatore: G.S. Podisti Pandino"
+    },
+    {
+      "id": "auto-071414d778923a4b",
+      "nome": "50ª MONTEFORTIANA - TROFEO SANT'ANTONIO ABATE - FALCONERI",
+      "data": "2027-01-17",
+      "luogo": "Monteforte D’Alpone (VR) piazza Salvo d'Acquisto",
+      "regione": "Veneto",
+      "tipo": "Camminata",
+      "distanza": "6 pianeggiante - 9 - 14 - 20 collinari km",
+      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2026-montefortiana-2/2027-01-17-00-00",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Verona; organizzatore: A.S.D. Valdapone; nessun annullamento segnalato nella scheda al controllo del 2026-11-28; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
     },
     {
       "id": "new27-energia",
@@ -431,6 +659,30 @@
       "fonte": "https://www.ahotu.com/it/calendario/camminata/italia",
       "verifica": "aggregatore",
       "note": "Evento riportato da un calendario terzo: verificare presso l’organizzatore prima di partecipare."
+    },
+    {
+      "id": "auto-bf332ee5f7ecb5a3",
+      "nome": "47ª CAMINADA DE SAN BIAGIO",
+      "data": "2027-01-24",
+      "luogo": "Bovolone Centro Sportivo S. Pierino Via Creari 32",
+      "regione": "Veneto",
+      "tipo": "Camminata",
+      "distanza": "6 - 13 km",
+      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2027-caminada-de-san-biagio/2027-01-24-00-00",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Verona; organizzatore: G.P. Gli Sbandati; nessun annullamento segnalato nella scheda al controllo del 2026-11-25"
+    },
+    {
+      "id": "auto-671e70d537e8dc99",
+      "nome": "10ª MARCIA DEI DUE SANTUARI",
+      "data": "2027-02-07",
+      "luogo": "Castelleone (CR) - [Centro Sportivo Via Dosso]",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "9-13-20 km",
+      "fonte": "https://www.fiaspcremona.it/vai-al-mese/2/2027",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Cremona; organizzatore: Anonima Podisti Castelleone"
     },
     {
       "id": "walk-2027-003",
@@ -505,6 +757,18 @@
       "note": "Data pubblicata sul sito dell’organizzatore; ricontrollare prima di partire."
     },
     {
+      "id": "auto-9eec783c43fe5cea",
+      "nome": "8ª MARCIA DEI PESETT",
+      "data": "2027-03-07",
+      "luogo": "Ripalta Guerina (CR)",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "8-13-19 km",
+      "fonte": "https://www.fiaspcremona.it/vai-al-mese/3/2027",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Cremona; organizzatore: A.S.D. Guerinese"
+    },
+    {
       "id": "walk-2027-008",
       "nome": "Chianti Trail Ultra — camminata",
       "data": "2027-03-19",
@@ -515,6 +779,18 @@
       "fonte": "https://www.ahotu.com/it/calendario/camminata/italia",
       "verifica": "aggregatore",
       "note": "Evento riportato da un calendario terzo: verificare presso l’organizzatore prima di partecipare."
+    },
+    {
+      "id": "volantino-2027-carrega",
+      "nome": "Tra Parma e i boschi di Carrega",
+      "data": "2027-03-29",
+      "luogo": "Parma (PR)",
+      "regione": "Emilia-Romagna",
+      "tipo": "camminata non competitiva",
+      "distanza": "62 km",
+      "fonte": "https://www.facebook.com/groups/347405427775423",
+      "verifica": "aggregatore",
+      "note": "Camminata di gruppo autogestita a passo veloce, senza assistenza sul percorso; partenza ore 7:00. Verificare."
     },
     {
       "id": "walk-2027-009",
@@ -565,6 +841,54 @@
       "note": "Data pubblicata sul sito dell’organizzatore; ricontrollare prima di partire."
     },
     {
+      "id": "volantino-2027-tuscany",
+      "nome": "Tuscany Crossing – Cammino della Val d'Orcia",
+      "data": "2027-04-16",
+      "luogo": "Castiglione d'Orcia (SI)",
+      "regione": "Toscana",
+      "tipo": "camminata non competitiva",
+      "distanza": "53 / 103 km",
+      "fonte": "https://www.facebook.com/groups/347405427775423",
+      "verifica": "aggregatore",
+      "note": "Calendario del gruppo: 16–17 aprile 2027; locandina: partenza a mezzanotte. Giorno di partenza dei singoli percorsi da confermare."
+    },
+    {
+      "id": "auto-fb64ae36845d2a71",
+      "nome": "3ª MARCIA AMICI DI EDO",
+      "data": "2027-04-18",
+      "luogo": "Pizzighettone (CR)",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "6-13-18 km",
+      "fonte": "https://www.fiaspcremona.it/vai-al-mese/4/2027",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Cremona; organizzatore: G.S. Amici Di Edo - Odv"
+    },
+    {
+      "id": "volantino-2027-ville",
+      "nome": "50ª Marcia delle Ville",
+      "data": "2027-04-25",
+      "luogo": "Marlia, Capannori (LU)",
+      "regione": "Toscana",
+      "tipo": "camminata non competitiva",
+      "distanza": "4 / 7 / 10 / 16 / 21 / 28 / 42 km",
+      "fonte": "https://www.facebook.com/groups/347405427775423",
+      "verifica": "aggregatore",
+      "note": "Piazza del mercato ortofrutticolo. Locandina prevede Expo sabato 24 aprile. Verificare presso gli organizzatori."
+    },
+    {
+      "id": "auto-b9488cd504b6744a",
+      "nome": "53ª MARCIA 2 MULINI",
+      "data": "2027-05-01",
+      "luogo": "Ticengo (CR)",
+      "regione": "Lombardia",
+      "tipo": "Camminata",
+      "distanza": "6-12-18 km",
+      "fonte": "https://www.fiaspcremona.it/vai-al-mese/5/2027",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Cremona; organizzatore: G.S.R. Ticengo"
+    },
+    {
       "id": "walk-2027-014",
       "nome": "La Sgambettata",
       "data": "2027-05-02",
@@ -584,201 +908,21 @@
       "regione": "Lazio",
       "tipo": "camminata",
       "distanza": "18, 37, 55 km",
-      "fonte": "https://maratonalagodibolsena.it/iscrizione-2/",
+      "fonte": "https://maratonalagodibolsena.it/",
       "verifica": "organizzatore",
-      "note": "Data pubblicata sul sito dell’organizzatore; ricontrollare prima di partire."
+      "note": "Edizione XI del 2 maggio 2027. Percorsi 18 / 37 / 55 km confermati da locandina e sito organizzatore; verificare dettagli prima di partire."
     },
     {
-      "id": "walk-2027-015",
-      "nome": "Walking Francigena Ultramarathon",
-      "data": "2027-10-09",
-      "luogo": "Siena (SI) – Acquapendente (VT)",
-      "regione": "Toscana",
-      "tipo": "camminata",
-      "distanza": "15–130 km (tratte da confermare)",
-      "fonte": "https://www.francigenaultramarathon.com/",
+      "id": "volantino-2027-pietra-nera",
+      "nome": "Hiking della Pietra Nera",
+      "data": "2027-05-16",
+      "luogo": "Uscio, Lumarzo e Sori (GE)",
+      "regione": "Liguria",
+      "tipo": "camminata non competitiva",
+      "distanza": "9,5 / 20 km",
+      "fonte": "https://www.hikingdellapietranera.it/",
       "verifica": "organizzatore",
-      "note": "Data pubblicata sul sito dell’organizzatore; ricontrollare prima di partire."
-    },
-    {
-      "id": "auto-4838462dea9c6c95",
-      "nome": "28ª MARCIA DEI TRI CAPITEI",
-      "data": "2026-12-06",
-      "luogo": "Via Palesella, 42C - Cerea",
-      "regione": "Veneto",
-      "tipo": "Camminata",
-      "distanza": "6 - 12 - 19 km",
-      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/202-tri-capitei/2026-12-06-00-00",
-      "verifica": "organizzatore",
-      "note": "Fonte FIASP Verona; organizzatore: Ass. Quartiere Palesella G.P.; nessun annullamento segnalato nella scheda al controllo del 2026-11-25"
-    },
-    {
-      "id": "auto-1987be815f8ad75b",
-      "nome": "38° MARCIA DEL MANDORLATO",
-      "data": "2026-12-13",
-      "luogo": "Cologna Veneta, Via XX marzo 68 presso Palazzetto dello sport Comunale",
-      "regione": "Veneto",
-      "tipo": "Camminata",
-      "distanza": "6 - 11 - 17 km",
-      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2026-marcia-del-mandorlato/2026-12-13-17-30",
-      "verifica": "organizzatore",
-      "note": "Fonte FIASP Verona; organizzatore: Podistica Colognese; nessun annullamento segnalato nella scheda al controllo del 2026-11-25"
-    },
-    {
-      "id": "auto-65a5f77ff6d42138",
-      "nome": "39ª CAMINADA DE BACO",
-      "data": "2027-01-06",
-      "luogo": "Bovolone Via Casella",
-      "regione": "Veneto",
-      "tipo": "Camminata",
-      "distanza": "6 - 12 -18 km",
-      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2027-caminada-de-baco/2027-01-06-00-00",
-      "verifica": "organizzatore",
-      "note": "Fonte FIASP Verona; organizzatore: Gruppo Sociale Sportivo Casella; nessun annullamento segnalato nella scheda al controllo del 2026-11-25"
-    },
-    {
-      "id": "auto-bf332ee5f7ecb5a3",
-      "nome": "47ª CAMINADA DE SAN BIAGIO",
-      "data": "2027-01-24",
-      "luogo": "Bovolone Centro Sportivo S. Pierino Via Creari 32",
-      "regione": "Veneto",
-      "tipo": "Camminata",
-      "distanza": "6 - 13 km",
-      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2027-caminada-de-san-biagio/2027-01-24-00-00",
-      "verifica": "organizzatore",
-      "note": "Fonte FIASP Verona; organizzatore: G.P. Gli Sbandati; nessun annullamento segnalato nella scheda al controllo del 2026-11-25"
-    },
-    {
-      "id": "auto-810b4bb99afb3939",
-      "nome": "18ª PASSI NEL TEMPO - MARCIA GUIDATA",
-      "data": "2027-01-16",
-      "luogo": "Monteforte d’Alpone P.za Salvo d'Acquisto",
-      "regione": "Veneto",
-      "tipo": "Camminata",
-      "distanza": "10 km",
-      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2027-passi-nel-tempo/2027-01-16-00-00",
-      "verifica": "organizzatore",
-      "note": "Fonte FIASP Verona; organizzatore: A.S.D. Valdapone; nessun annullamento segnalato nella scheda al controllo del 2026-11-25"
-    },
-    {
-      "id": "auto-ab2c1d6315726e8e",
-      "nome": "5ª MARCIA CORRI BAGNOLO",
-      "data": "2026-11-29",
-      "luogo": "Bagnolo Cremasco (CR)",
-      "regione": "Lombardia",
-      "tipo": "Camminata",
-      "distanza": "7-13-18 km",
-      "fonte": "https://www.fiaspcremona.it/calendario",
-      "verifica": "organizzatore",
-      "note": "Fonte FIASP Cremona; organizzatore: G.P. Bagnolese"
-    },
-    {
-      "id": "auto-b08dbf3a4c92d204",
-      "nome": "46ª CAMMINATA PANDINESE",
-      "data": "2027-01-17",
-      "luogo": "Pandino (CR) - [Palestra Scuole Elementari]",
-      "regione": "Lombardia",
-      "tipo": "Camminata",
-      "distanza": "8,5-13,5-18,5-22 km",
-      "fonte": "https://www.fiaspcremona.it/vai-al-mese/1/2027",
-      "verifica": "organizzatore",
-      "note": "Fonte FIASP Cremona; organizzatore: G.S. Podisti Pandino"
-    },
-    {
-      "id": "auto-fa7f984ad6643e74",
-      "nome": "20ª MARCIA DELLA VALLE DELL'OGLIO",
-      "data": "2027-10-03",
-      "luogo": "Soncino (CR) - Via Brescia [Ex Colonia Fluviale Fiume Oglio]",
-      "regione": "Lombardia",
-      "tipo": "Camminata",
-      "distanza": "8-14-18 km",
-      "fonte": "https://www.fiaspcremona.it/vai-al-mese/10/2027",
-      "verifica": "organizzatore",
-      "note": "Fonte FIASP Cremona; organizzatore: AVIS AIDO SONCINO Amici dello Sport"
-    },
-    {
-      "id": "auto-158655e1ff6be0cd",
-      "nome": "21ª MARCIA UN PAESAGGIO DA RISCOPRIRE",
-      "data": "2027-10-24",
-      "luogo": "Dovera (CR)",
-      "regione": "Lombardia",
-      "tipo": "Camminata",
-      "distanza": "8-13-21 km",
-      "fonte": "https://www.fiaspcremona.it/vai-al-mese/10/2027",
-      "verifica": "organizzatore",
-      "note": "Fonte FIASP Cremona; organizzatore: Proloco Dovera - Sezione Podismo"
-    },
-    {
-      "id": "auto-f9733bc84c0b1c8a",
-      "nome": "40ª CAMMINATA PER GLI AMICI SCOMPARSI",
-      "data": "2026-12-06",
-      "luogo": "Palazzo Pignano (CR)",
-      "regione": "Lombardia",
-      "tipo": "Camminata",
-      "distanza": "6-11-15 km",
-      "fonte": "https://www.fiaspcremona.it/vai-al-mese/12/2026",
-      "verifica": "organizzatore",
-      "note": "Fonte FIASP Cremona; organizzatore: Gruppi FIASP Comitato Territoriale di Cremona"
-    },
-    {
-      "id": "auto-0a9d999a595b2029",
-      "nome": "41ª CAMMINATA PER GLI AMICI SCOMPARSI",
-      "data": "2027-12-05",
-      "luogo": "Palazzo Pignano (CR)",
-      "regione": "Lombardia",
-      "tipo": "Camminata",
-      "distanza": "6-11-15 km",
-      "fonte": "https://www.fiaspcremona.it/vai-al-mese/12/2027",
-      "verifica": "organizzatore",
-      "note": "Fonte FIASP Cremona; organizzatore: Gruppi FIASP Comitato Territoriale di Cremona"
-    },
-    {
-      "id": "auto-671e70d537e8dc99",
-      "nome": "10ª MARCIA DEI DUE SANTUARI",
-      "data": "2027-02-07",
-      "luogo": "Castelleone (CR) - [Centro Sportivo Via Dosso]",
-      "regione": "Lombardia",
-      "tipo": "Camminata",
-      "distanza": "9-13-20 km",
-      "fonte": "https://www.fiaspcremona.it/vai-al-mese/2/2027",
-      "verifica": "organizzatore",
-      "note": "Fonte FIASP Cremona; organizzatore: Anonima Podisti Castelleone"
-    },
-    {
-      "id": "auto-9eec783c43fe5cea",
-      "nome": "8ª MARCIA DEI PESETT",
-      "data": "2027-03-07",
-      "luogo": "Ripalta Guerina (CR)",
-      "regione": "Lombardia",
-      "tipo": "Camminata",
-      "distanza": "8-13-19 km",
-      "fonte": "https://www.fiaspcremona.it/vai-al-mese/3/2027",
-      "verifica": "organizzatore",
-      "note": "Fonte FIASP Cremona; organizzatore: A.S.D. Guerinese"
-    },
-    {
-      "id": "auto-fb64ae36845d2a71",
-      "nome": "3ª MARCIA AMICI DI EDO",
-      "data": "2027-04-18",
-      "luogo": "Pizzighettone (CR)",
-      "regione": "Lombardia",
-      "tipo": "Camminata",
-      "distanza": "6-13-18 km",
-      "fonte": "https://www.fiaspcremona.it/vai-al-mese/4/2027",
-      "verifica": "organizzatore",
-      "note": "Fonte FIASP Cremona; organizzatore: G.S. Amici Di Edo - Odv"
-    },
-    {
-      "id": "auto-b9488cd504b6744a",
-      "nome": "53ª MARCIA 2 MULINI",
-      "data": "2027-05-01",
-      "luogo": "Ticengo (CR)",
-      "regione": "Lombardia",
-      "tipo": "Camminata",
-      "distanza": "6-12-18 km",
-      "fonte": "https://www.fiaspcremona.it/vai-al-mese/5/2027",
-      "verifica": "organizzatore",
-      "note": "Fonte FIASP Cremona; organizzatore: G.S.R. Ticengo"
+      "note": "Due percorsi ad anello. Locandina: quote adulti 22 €, minori 6–12 anni 15 €. Verificare sul sito dell’organizzatore."
     },
     {
       "id": "auto-dcd188cebd8f8ee2",
@@ -805,6 +949,18 @@
       "note": "Fonte FIASP Cremona; organizzatore: Trigolo Sport A.S.D."
     },
     {
+      "id": "volantino-2027-maternum",
+      "nome": "Maternum Marathon",
+      "data": "2027-06-13",
+      "luogo": "Piansano (VT)",
+      "regione": "Lazio",
+      "tipo": "camminata non competitiva",
+      "distanza": "11 / 19 / 39 km",
+      "fonte": "https://www.maternummarathon.it/",
+      "verifica": "organizzatore",
+      "note": "Data 13 giugno 2027 da locandina 'segna la data' e calendario del gruppo; sito organizzatore riporta ancora l'edizione 2026: confermare prima di partire."
+    },
+    {
       "id": "auto-26a39f45a4e06c86",
       "nome": "25ª MARCIA DELL'APPRODO",
       "data": "2027-07-04",
@@ -815,6 +971,18 @@
       "fonte": "https://www.fiaspcremona.it/vai-al-mese/7/2027",
       "verifica": "organizzatore",
       "note": "Fonte FIASP Cremona; organizzatore: Associazione L'approdo"
+    },
+    {
+      "id": "volantino-2027-ponti",
+      "nome": "Giro dei 2 ponti e delle 4 province",
+      "data": "2027-07-17",
+      "luogo": "Casalmaggiore (CR)",
+      "regione": "Lombardia",
+      "tipo": "camminata non competitiva",
+      "distanza": "62 km",
+      "fonte": "https://www.facebook.com/groups/347405427775423",
+      "verifica": "aggregatore",
+      "note": "Calendario: 17–18 luglio, camminata notturna autogestita a passo veloce senza assistenza sul percorso; partenza 18:45. Verificare."
     },
     {
       "id": "auto-42d53150ab49d724",
@@ -841,148 +1009,52 @@
       "note": "Fonte FIASP Cremona; organizzatore: G.P. Bolzone"
     },
     {
-      "id": "auto-bce603de9b0fc8a5",
-      "nome": "10° CORSA DEI BABBI NATALE A PONZANO VENETO",
-      "data": "2026-11-29",
-      "luogo": "Stadio Comunale di Ponzano Veneto (TV) - Via del bellato 2",
-      "regione": "Veneto",
+      "id": "auto-fa7f984ad6643e74",
+      "nome": "20ª MARCIA DELLA VALLE DELL'OGLIO",
+      "data": "2027-10-03",
+      "luogo": "Soncino (CR) - Via Brescia [Ex Colonia Fluviale Fiume Oglio]",
+      "regione": "Lombardia",
       "tipo": "Camminata",
-      "distanza": "6 km, 10 km",
-      "fonte": "https://podopodo.it/corse-e-camminate-non-competitive/2026/11/29/10-corsa-dei-babbi-natale-a-ponzano-veneto/",
-      "verifica": "aggregatore",
-      "note": "Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
-    },
-    {
-      "id": "auto-f20aafaf38fae2d8",
-      "nome": "53° EDIZIONE DE LA CIASPOLADA",
-      "data": "2027-01-05",
-      "luogo": "BORGO D'ANAUNIA",
-      "regione": "Trentino-Alto Adige",
-      "tipo": "Camminata",
-      "distanza": "7 km",
-      "fonte": "https://podopodo.it/ciaspolate-winter-nordic-walking-2/2027/01/05/53-edizione-de-la-ciaspolada/",
-      "verifica": "aggregatore",
-      "note": "Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
-    },
-    {
-      "id": "auto-add142ce54ccba93",
-      "nome": "CORSA DELLA COMETA A CASTELNOVO BARIANO",
-      "data": "2026-12-08",
-      "luogo": "Castelnovo Bariano Piazza Municipale",
-      "regione": "Veneto",
-      "tipo": "Camminata",
-      "distanza": "Km 5 e 10 - pianeggianti",
-      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2026-corsa-cometa/2026-12-08-07-00",
+      "distanza": "8-14-18 km",
+      "fonte": "https://www.fiaspcremona.it/vai-al-mese/10/2027",
       "verifica": "organizzatore",
-      "note": "Fonte FIASP Verona; organizzatore: Pro Loco Castelnovo Bariano; nessun annullamento segnalato nella scheda al controllo del 2026-11-28; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+      "note": "Fonte FIASP Cremona; organizzatore: AVIS AIDO SONCINO Amici dello Sport"
     },
     {
-      "id": "auto-071414d778923a4b",
-      "nome": "50ª MONTEFORTIANA - TROFEO SANT'ANTONIO ABATE - FALCONERI",
-      "data": "2027-01-17",
-      "luogo": "Monteforte D’Alpone (VR) piazza Salvo d'Acquisto",
-      "regione": "Veneto",
-      "tipo": "Camminata",
-      "distanza": "6 pianeggiante - 9 - 14 - 20 collinari km",
-      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2026-montefortiana-2/2027-01-17-00-00",
+      "id": "walk-2027-015",
+      "nome": "Walking Francigena Ultramarathon",
+      "data": "2027-10-09",
+      "luogo": "Siena (SI) – Acquapendente (VT)",
+      "regione": "Toscana",
+      "tipo": "camminata",
+      "distanza": "15–130 km (tratte da confermare)",
+      "fonte": "https://www.francigenaultramarathon.com/",
       "verifica": "organizzatore",
-      "note": "Fonte FIASP Verona; organizzatore: A.S.D. Valdapone; nessun annullamento segnalato nella scheda al controllo del 2026-11-28; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+      "note": "Data pubblicata sul sito dell’organizzatore; ricontrollare prima di partire."
     },
     {
-      "id": "auto-73e6000a76328eb9",
-      "nome": "30° EL GIRO DEL TARTARO",
-      "data": "2027-01-10",
-      "luogo": "Vigasio Impianti Sportivi Comunali Via Alazeri 3",
-      "regione": "Veneto",
+      "id": "auto-158655e1ff6be0cd",
+      "nome": "21ª MARCIA UN PAESAGGIO DA RISCOPRIRE",
+      "data": "2027-10-24",
+      "luogo": "Dovera (CR)",
+      "regione": "Lombardia",
       "tipo": "Camminata",
-      "distanza": "7 - 14 km",
-      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2027-el-giro-del-tartaro/2027-01-10-00-00",
+      "distanza": "8-13-21 km",
+      "fonte": "https://www.fiaspcremona.it/vai-al-mese/10/2027",
       "verifica": "organizzatore",
-      "note": "Fonte FIASP Verona; organizzatore: Olimpia Club Vigasio A.S.D.; nessun annullamento segnalato nella scheda al controllo del 2026-11-28; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+      "note": "Fonte FIASP Cremona; organizzatore: Proloco Dovera - Sezione Podismo"
     },
     {
-      "id": "auto-bab8cc96d5295196",
-      "nome": "CORRI PER TELETHON",
-      "data": "2026-12-06",
-      "luogo": "Bonate Sotto (BG)",
+      "id": "auto-0a9d999a595b2029",
+      "nome": "41ª CAMMINATA PER GLI AMICI SCOMPARSI",
+      "data": "2027-12-05",
+      "luogo": "Palazzo Pignano (CR)",
       "regione": "Lombardia",
       "tipo": "Camminata",
-      "distanza": "Da consultare",
-      "fonte": "https://fiaspbergamo.it/manifestazioni/",
+      "distanza": "6-11-15 km",
+      "fonte": "https://www.fiaspcremona.it/vai-al-mese/12/2027",
       "verifica": "organizzatore",
-      "note": "Calendario ludico-motorio FIASP Bergamo e Brescia; verificare modalità di partecipazione con gli organizzatori.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
-    },
-    {
-      "id": "auto-8f6346c3bdbcfff5",
-      "nome": "19ª CAMMINATA \"BERGAMO HA UN CUORE GRANDE\" PER LA SOLIDARIETA'",
-      "data": "2026-12-13",
-      "luogo": "Bergamo (BG)",
-      "regione": "Lombardia",
-      "tipo": "Camminata",
-      "distanza": "Da consultare",
-      "fonte": "https://fiaspbergamo.it/manifestazioni/",
-      "verifica": "organizzatore",
-      "note": "Calendario ludico-motorio FIASP Bergamo e Brescia; verificare modalità di partecipazione con gli organizzatori.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
-    },
-    {
-      "id": "auto-30d167c0dce124e2",
-      "nome": "TRAIL DELLA LEPRE BIANCA",
-      "data": "2027-01-06",
-      "luogo": "Ristoro Magna e Bevi - Passo Pian delle Fugazze - Vallarsa",
-      "regione": "Trentino-Alto Adige",
-      "tipo": "Camminata",
-      "distanza": "17 km",
-      "fonte": "https://podopodo.it/trail-running/2027/01/06/trail-della-lepre-bianca/",
-      "verifica": "aggregatore",
-      "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
-    },
-    {
-      "id": "auto-ea12f4b0017593b2",
-      "nome": "CALABROSA 2027",
-      "data": "2027-01-06",
-      "luogo": "SANT' EUFEMIA VIA INDIPENDENZA 35 BRESCIA ORATORIO FRASSATI",
-      "regione": "Lombardia",
-      "tipo": "Camminata",
-      "distanza": "8 km, 17 km",
-      "fonte": "https://podopodo.it/corse-e-camminate-non-competitive/2027/01/06/calabrosa-2027/",
-      "verifica": "aggregatore",
-      "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
-    },
-    {
-      "id": "auto-3fd94c26c4548291",
-      "nome": "CALABROSA 2027",
-      "data": "2027-01-06",
-      "luogo": "SANT EUFEMIA ORATORIO FRASSATI VIA INDIPENDENZA 35 BS",
-      "regione": "Lombardia",
-      "tipo": "Camminata",
-      "distanza": "8 km",
-      "fonte": "https://corsenoncompetitive.it/corse/calabrosa-2027/",
-      "verifica": "aggregatore",
-      "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
-    },
-    {
-      "id": "auto-03957e602102735b",
-      "nome": "6 ORE DI NATALE",
-      "data": "2026-12-20",
-      "luogo": "San Giovanni di polaveno bs",
-      "regione": "Lombardia",
-      "tipo": "Camminata",
-      "distanza": "7 km",
-      "fonte": "https://podopodo.it/corse-e-camminate-non-competitive/2026/12/20/6-ore-di-natale/",
-      "verifica": "aggregatore",
-      "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
-    },
-    {
-      "id": "auto-3be1a8b79e08bb1f",
-      "nome": "28a STRACASORATE",
-      "data": "2027-01-10",
-      "luogo": "CASORATE PRIMO",
-      "regione": "Lombardia",
-      "tipo": "Camminata",
-      "distanza": "7 km, 10 km, 14 km, 21 km",
-      "fonte": "https://podopodo.it/corse-e-camminate-non-competitive/2027/01/10/28a-stracasorate/",
-      "verifica": "aggregatore",
-      "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+      "note": "Fonte FIASP Cremona; organizzatore: Gruppi FIASP Comitato Territoriale di Cremona"
     }
   ]
 }

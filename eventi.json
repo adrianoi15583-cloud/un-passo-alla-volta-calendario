@@ -1055,6 +1055,18 @@
       "fonte": "https://www.fiaspcremona.it/vai-al-mese/12/2027",
       "verifica": "organizzatore",
       "note": "Fonte FIASP Cremona; organizzatore: Gruppi FIASP Comitato Territoriale di Cremona"
+    },
+    {
+      "id": "auto-afbab9b97ca1ee40",
+      "nome": "5 Ville",
+      "data": "2027-02-07",
+      "luogo": "Piazza della Libertà - Bertinoro",
+      "regione": "Emilia-Romagna",
+      "tipo": "Camminata",
+      "distanza": "2 km, 5 km, 13 km",
+      "fonte": "https://podopodo.it/corse-e-camminate-non-competitive/2027/02/07/5-ville/",
+      "verifica": "aggregatore",
+      "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
     }
   ]
 }

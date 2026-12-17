@@ -1067,6 +1067,66 @@
       "fonte": "https://podopodo.it/corse-e-camminate-non-competitive/2027/02/07/5-ville/",
       "verifica": "aggregatore",
       "note": "Segnalazione da calendario pubblico.; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
+      "id": "auto-a11875b40f350a8e",
+      "nome": "14ª ASPETTANDO LA CORRILLASI - CAMMINIAMO INSIEME OLTRE LA DISABILITA' 6ª PASEGGIATA SCUOLA SPORT",
+      "data": "2027-03-05",
+      "luogo": "Illasi piazzale Olimpia (stadio Venturi)",
+      "regione": "Veneto",
+      "tipo": "Camminata",
+      "distanza": "Km. 3 - 6",
+      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2027-14-aspettando-la-corrillasi/2027-03-05-00-00",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Verona; organizzatore: Gruppo Marciatori Valdillasi; nessun annullamento segnalato nella scheda al controllo del 2026-12-17; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
+      "id": "auto-688566c3aa64d030",
+      "nome": "4ª EDIZIONE 4 PASSI PER VILLABONA",
+      "data": "2027-02-28",
+      "luogo": "Piazza San Costanzo Villa d'Adige",
+      "regione": "Veneto",
+      "tipo": "Camminata",
+      "distanza": "7 -12 - 20 km",
+      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2027-4-passi-per-villabona/2027-02-28-22-21",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Verona; organizzatore: ADIGE E20 APS; nessun annullamento segnalato nella scheda al controllo del 2026-12-17; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
+      "id": "auto-9cb28140d911dcd3",
+      "nome": "45ª CAMINADA AI CASONI",
+      "data": "2027-02-14",
+      "luogo": "Casoni di Legnago Centro Polifunzionale Via Pisane Righette",
+      "regione": "Veneto",
+      "tipo": "Camminata",
+      "distanza": "7 -12 -17 km",
+      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2027-caminada-ai-casoni/2027-02-14-00-00",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Verona; organizzatore: G.P. Casoni - Associazione Sacra Famiglia APS; nessun annullamento segnalato nella scheda al controllo del 2026-12-17; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
+      "id": "auto-242c6409a437dfbe",
+      "nome": "32ª MARCIA DEI 3 MULINI",
+      "data": "2027-03-07",
+      "luogo": "Minerbe, via Verdi \"Pala Minerbe\"",
+      "regione": "Veneto",
+      "tipo": "Camminata",
+      "distanza": "5 - 10 - 20 km",
+      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2027-marcia-dei-3-mulini/2027-03-07-00-00",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Verona; organizzatore: Pro Loco Minerbe; nessun annullamento segnalato nella scheda al controllo del 2026-12-17; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
+    },
+    {
+      "id": "auto-d1724e8b570e5b0c",
+      "nome": "52ª SGAMBADA DE SAN GIUSEPPE",
+      "data": "2027-03-21",
+      "luogo": "presso il Centro Essicazione Uve della CANTINA VALPANTENA (Cantine di Verona), Via Sezano a 200 mt. dal cimitero di S. Maria in Stelle",
+      "regione": "Veneto",
+      "tipo": "Camminata",
+      "distanza": "6 - 10 - 16 km",
+      "fonte": "https://www.fiaspverona.org/index.php/calendario-eventi/2027-sgambata/2027-03-21-00-00",
+      "verifica": "organizzatore",
+      "note": "Fonte FIASP Verona; organizzatore: G.S.D. Mombocar; nessun annullamento segnalato nella scheda al controllo del 2026-12-17; Informazioni soggette a variazioni: consultare la fonte prima di partecipare."
     }
   ]
 }
